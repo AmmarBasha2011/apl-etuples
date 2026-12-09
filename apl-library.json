@@ -1,20 +1,20 @@
 {
-  "name": "etuples",
-  "package": "etuples",
-  "version": "1.0.0",
-  "title": "مكتبة etuples — مكتبة etuples للغة APL للغة APL",
-  "description": "مكتبة etuples للغة APL. كلمات عربية للغة APL تلف حزمة etuples.",
-  "entry": "etuples_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "etuples"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "etuples"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-etuples"
+ "name": "etuples",
+ "package": "etuples",
+ "version": "1.0.0",
+ "title": "مكتبة etuples للغة APL",
+ "description": "مكتبة etuples للغة APL. كلمات عربية للغة APL تلف حزمة etuples.",
+ "entry": "etuples_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "etuples"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "etuples"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-etuples"
 }
