@@ -3,7 +3,7 @@
  "package": "etuples",
  "version": "1.0.0",
  "title": "مكتبة etuples للغة APL",
- "description": "مكتبة etuples للغة APL. كلمات عربية للغة APL تلف حزمة etuples.",
+ "description": "محاكاة تعبيرات S باستخدام الصفوف بأسماء عربية: تطبيق الدوال والتقييم المرتد.",
  "entry": "etuples_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
